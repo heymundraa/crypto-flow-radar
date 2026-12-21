@@ -1,155 +1,155 @@
 {
- "updated": "2026-12-20T03:06:38.887Z",
+ "updated": "2026-12-21T03:07:52.049Z",
  "wallets": [
   {
    "a": "0x7fdafde5cfb5465924316eced2d3715494c517d1",
    "name": "BobbyBigSize",
-   "month": 28643222,
-   "all": 207096223
+   "month": 25157056,
+   "all": 208136759
   },
   {
    "a": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
    "name": null,
-   "month": 3592552,
-   "all": 74890953
+   "month": 4734975,
+   "all": 74659645
   },
   {
    "a": "0x8e096995c3e4a3f0bc5b3ea1cba94de2aa4d70c9",
    "name": "憨巴小龙",
-   "month": 4753031,
-   "all": 65331806
+   "month": 3642647,
+   "all": 65533740
   },
   {
    "a": "0x77375a8c9d13bf79afb2a87f1b0ac1dfd5f5bf66",
    "name": null,
-   "month": 3201679,
-   "all": 60675471
+   "month": 3706685,
+   "all": 61658378
   },
   {
    "a": "0x023a3d058020fb76cca98f01b3c48c8938a22355",
    "name": "Auros",
-   "month": 449084,
-   "all": 58673423
+   "month": 1194759,
+   "all": 58681545
   },
   {
    "a": "0x856c35038594767646266bc7fd68dc26480e910d",
    "name": null,
-   "month": 11304190,
-   "all": 56721382
+   "month": 15239116,
+   "all": 57367368
   },
   {
    "a": "0xb695651daa495f59dd2725c6fe98322d8b51a92d",
    "name": null,
-   "month": 12269956,
-   "all": 52209153
+   "month": 7061421,
+   "all": 51891453
   },
   {
    "a": "0xe867fbdad3291530e41530301ecb77693850c78e",
    "name": null,
-   "month": 417906,
-   "all": 50441750
+   "month": 5625899,
+   "all": 50182929
   },
   {
    "a": "0x010461c14e146ac35fe42271bdc1134ee31c703a",
    "name": null,
-   "month": 38476,
-   "all": 46242825
+   "month": 53765,
+   "all": 46255363
   },
   {
    "a": "0x218a65e21eddeece7a9df38c6bbdd89f692b7da2",
    "name": null,
-   "month": 13918266,
-   "all": 38305248
-  },
-  {
-   "a": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
-   "name": null,
-   "month": 10280916,
-   "all": 35155046
+   "month": 12083151,
+   "all": 39502620
   },
   {
    "a": "0xf517639a8872e756ac98d3c65507d2ebc25cc032",
    "name": "NMTD -Thank you Jeff",
-   "month": 3824200,
-   "all": 32981412
+   "month": 5453383,
+   "all": 34807668
   },
   {
-   "a": "0x024294c53a69c1e6b39810b3fac87385752fffa1",
+   "a": "0xfe7ce058edc7cfcde9ef8262ba51f8d4796ab7ae",
    "name": null,
-   "month": 874422,
-   "all": 32665215
+   "month": 5229095,
+   "all": 34762636
   },
   {
    "a": "0x156115e100141e9330620c253225cc5ee598a31a",
    "name": null,
-   "month": 17084,
-   "all": 29248851
+   "month": 847972,
+   "all": 29235551
   },
   {
    "a": "0x082e843a431aef031264dc232693dd710aedca88",
    "name": null,
-   "month": 167324,
-   "all": 28633261
+   "month": 6307281,
+   "all": 28393328
   },
   {
-   "a": "0xc926ddba8b7617dbc65712f20cf8e1b58b8598d3",
+   "a": "0x8607a7d180de23645db594d90621d837749408d5",
+   "name": "wanyekest",
+   "month": 245934,
+   "all": 27785203
+  },
+  {
+   "a": "0xe86b057f5eb764c9738d6b0d38170befd0723664",
    "name": null,
-   "month": 6241556,
-   "all": 27841295
+   "month": 793011,
+   "all": 26230293
   },
   {
    "a": "0xaf0fdd39e5d92499b0ed9f68693da99c0ec1e92e",
    "name": null,
-   "month": 2941411,
-   "all": 25799343
+   "month": 4449789,
+   "all": 25856455
   },
   {
    "a": "0x3fc56e944aa7b1594c85861b2d46a07f82a2c0c1",
    "name": null,
-   "month": 1227742,
-   "all": 23773705
+   "month": 873242,
+   "all": 23824062
   },
   {
    "a": "0x7717a7a245d9f950e586822b8c9b46863ed7bd7e",
    "name": null,
-   "month": 1348297,
-   "all": 23699572
+   "month": 1720182,
+   "all": 23804817
   },
   {
    "a": "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5",
    "name": null,
-   "month": 4319229,
-   "all": 22573390
+   "month": 4060936,
+   "all": 22924357
   },
   {
    "a": "0x519c721de735f7c9e6146d167852e60d60496a47",
    "name": null,
-   "month": 8264802,
-   "all": 21749672
+   "month": 11063272,
+   "all": 21728886
+  },
+  {
+   "a": "0xbfc79c444c41a74516bf31237ebf586a231480b4",
+   "name": null,
+   "month": 1756725,
+   "all": 20320684
   },
   {
    "a": "0x0ddf9bae2af4b874b96d287a5ad42eb47138a902",
    "name": "Penision Fund",
-   "month": 1773120,
-   "all": 19595647
-  },
-  {
-   "a": "0x7a6d5fc57f6906f337c48fe2763c3a501304f79c",
-   "name": null,
-   "month": 17563,
-   "all": 18844841
+   "month": 2143519,
+   "all": 19966046
   },
   {
    "a": "0x31dea2516beee92135b96f464eeec3cf292a13f2",
    "name": null,
-   "month": 579257,
-   "all": 17054526
+   "month": 708889,
+   "all": 17103779
   },
   {
-   "a": "0x5f94a51948d2376ad34a6fadfa2544e651b74b96",
+   "a": "0xa2d1dd0f09239349354b662f75fbd81f3dbc824e",
    "name": null,
-   "month": 2171487,
-   "all": 16635784
+   "month": 1901041,
+   "all": 16823877
   }
  ]
 }
