@@ -1,29 +1,9 @@
 {
- "equity": 98.9554,
+ "equity": 99.83,
  "peak": 100,
  "halted": false,
  "alerted": false,
- "open": [
-  {
-   "id": "ENAUSDT:1797775200000",
-   "sym": "ENAUSDT",
-   "side": "SHORT",
-   "kind": "CHoCH",
-   "entry": 0.12833499999999998,
-   "sl": 0.12946071428571426,
-   "tps": [
-    0.1272092857142857,
-    0.12552071428571426,
-    0.12270642857142855
-   ],
-   "passed": 6,
-   "t0": 1797775200000,
-   "cursor": 1797775199999,
-   "stage": 0,
-   "riskUsd": 1,
-   "notional": 114.0031725888325
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": "TRUMPUSDT:1797264000000",
@@ -34,6 +14,16 @@
    "pnl": -1.04,
    "opened": 1797264000000,
    "closed": 1797286854132
+  },
+  {
+   "id": "ENAUSDT:1797775200000",
+   "sym": "ENAUSDT",
+   "side": "SHORT",
+   "outcome": "TP1STOP",
+   "r": 1,
+   "pnl": 0.87,
+   "opened": 1797775200000,
+   "closed": 1797838445176
   }
  ],
  "seen": {
